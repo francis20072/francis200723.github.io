@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dulce Tentación - Proyecto musical con IA</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Cormorant+Garamond:ital,wght@0,400;1,400;1,600&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <nav class="site-nav" aria-label="Menú de navegación">
+    <a class="logo" href="#inicio">Dulce Tentación</a>
+    <ul class="nav-links">
+      <li><a href="#inicio">Inicio</a></li>
+      <li><a href="#canciones">Canciones</a></li>
+      <li><a href="#proceso">Proceso creativo</a></li>
+      <li><a href="#normas">Normas</a></li>
+    </ul>
+    <button class="theme-toggle" type="button" aria-label="Cambiar a modo claro" aria-pressed="false">
+      <span class="theme-icon" aria-hidden="true">☀</span>
+      <span class="theme-text">Claro</span>
+    </button>
+  </nav>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="inner hero-layout">
+        <div>
+          <p class="eyebrow">Proyecto musical con IA</p>
+          <h1>Dulce <span>Tentación</span></h1>
+          <p class="lead">Bienvenidos a una propuesta de bachata creada para explorar cómo la inteligencia artificial puede ayudar a imaginar letras, melodías, arreglos y una identidad visual propia.</p>
+          <div class="hero-actions">
+            <a class="button primary" href="#canciones">Escuchar canciones</a>
+            <a class="button" href="#proceso">Ver proceso</a>
+          </div>
+        </div>
+        <div class="cover" role="img" aria-label="Banner de portada de Dulce Tentación">
+          <div class="cover-badge">
+            <span>Bachata moderna</span>
+            <span>Curso 2025-2026</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="section-divider"></div>
+
+    <section aria-labelledby="presentacion-title">
+      <div class="inner">
+        <p class="eyebrow">Página principal</p>
+        <h2 id="presentacion-title">Presentación general del proyecto</h2>
+        <div class="intro-grid">
+          <article class="panel">
+            <h3>Texto de bienvenida</h3>
+            <p>Esta web presenta el proyecto musical Dulce Tentación, un grupo ficticio de bachata que combina ritmo caribeño, letras románticas y herramientas digitales para construir canciones originales.</p>
+          </article>
+          <article class="panel">
+            <h3>Explicación breve de la actividad</h3>
+            <p>La actividad consiste en crear una canción o pequeño repertorio usando IA de forma responsable: pensar una idea inicial, redactar instrucciones, generar propuestas, revisar el resultado y explicar qué parte ha sido editada por el alumnado.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <div class="section-divider"></div>
+
+    <section id="canciones" aria-labelledby="canciones-title">
+      <div class="inner">
+        <p class="eyebrow">Canciones</p>
+        <h2 id="canciones-title">Repertorio del proyecto</h2>
+        <p class="lead">Cada tarjeta incluye título, autor o grupo, género musical, una descripción breve y el reproductor con el archivo real de la canción.</p>
+        <div class="song-grid">
+          <article class="song-card">
+            <div class="song-art" aria-hidden="true"></div>
+            <div class="song-body">
+              <h3>Sin cobertura</h3>
+              <div class="meta">
+                <span><strong>Autor o grupo:</strong> Dulce Tentación</span>
+                <span><strong>Género:</strong> Bachata moderna</span>
+              </div>
+              <p>Un tema sobre desconectar del ruido, perder la señal y encontrarse de verdad en medio del ritmo.</p>
+              <audio controls preload="metadata" aria-label="Reproductor de Sin cobertura">
+                <source src="audio/sin-cobertura.mp3" type="audio/mpeg">
+                Tu navegador no permite reproducir audio.
+              </audio>
+              <a class="download-link" href="audio/sin-cobertura.mp3" download>Descargar canción</a>
+            </div>
+          </article>
+
+          <article class="song-card">
+            <div class="song-art" aria-hidden="true"></div>
+            <div class="song-body">
+              <h3>Pasa la botella</h3>
+              <div class="meta">
+                <span><strong>Autor o grupo:</strong> Dulce Tentación</span>
+                <span><strong>Género:</strong> Bachata urbana</span>
+              </div>
+              <p>Una canción de celebración con energía latina, pensada para cantar en grupo y moverse desde el primer compás.</p>
+              <audio controls preload="metadata" aria-label="Reproductor de Pasa la botella">
+                <source src="audio/pasa-la-botella.mp3" type="audio/mpeg">
+                Tu navegador no permite reproducir audio.
+              </audio>
+              <a class="download-link" href="audio/pasa-la-botella.mp3" download>Descargar canción</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <div class="section-divider"></div>
+
+    <section id="proceso" aria-labelledby="proceso-title">
+      <div class="inner">
+        <p class="eyebrow">Proceso creativo</p>
+        <h2 id="proceso-title">Explicación del proyecto</h2>
+        <div class="process-grid">
+          <article class="panel">
+            <h3>Idea inicial de la canción</h3>
+            <p>La idea inicial fue crear una bachata romántica sobre una persona que se enamora durante una noche de baile. Se buscó un tono cálido, latino y fácil de cantar.</p>
+          </article>
+          <article class="panel">
+            <h3>Herramientas de IA utilizadas</h3>
+            <p>Se pueden indicar aquí las herramientas usadas para generar letra, música, portada o edición, por ejemplo ChatGPT, Suno, Udio, Canva, Audacity u otras aplicaciones utilizadas en clase.</p>
+          </article>
+          <article class="panel">
+            <h3>Prompts o instrucciones dadas a la IA</h3>
+            <p>Ejemplo de instrucción empleada para generar una primera propuesta:</p>
+            <div class="prompt-box">Crea una letra de bachata romántica en español para un grupo llamado Dulce Tentación. Debe hablar de una noche de baile, tener estribillo pegadizo y un estilo moderno pero respetando la bachata tradicional.</div>
+          </article>
+          <article class="panel">
+            <h3>Creación y edición de la canción</h3>
+            <p>Después de generar una primera versión, se revisó la letra, se cambiaron palabras repetidas, se ajustó la duración de algunas frases y se eligieron los sonidos que encajaban mejor con el estilo del proyecto.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <div class="section-divider"></div>
+
+    <section id="normas" aria-labelledby="normas-title">
+      <div class="inner">
+        <p class="eyebrow">Normas y aviso legal</p>
+        <h2 id="normas-title">Uso responsable de la IA</h2>
+        <div class="legal-grid">
+          <article class="panel">
+            <h3>Uso responsable</h3>
+            <p>La IA se utiliza como apoyo creativo, no como sustituto total del trabajo personal. El resultado debe revisarse, comprenderse y adaptarse antes de publicarlo.</p>
+          </article>
+          <article class="panel">
+            <h3>Privacidad y datos</h3>
+            <p>No se deben introducir datos personales, imágenes privadas ni información sensible de compañeros, profesorado o terceras personas en herramientas de IA.</p>
+          </article>
+          <article class="panel">
+            <h3>Copyright, copyleft y Creative Commons</h3>
+            <p>Antes de usar música, imágenes o textos externos hay que comprobar su licencia. Los recursos Creative Commons pueden tener condiciones como citar al autor, no hacer uso comercial o compartir con la misma licencia.</p>
+          </article>
+          <article class="panel">
+            <h3>Derechos de autor</h3>
+            <p>Las canciones, imágenes y textos creados para el proyecto deben identificar qué partes son originales, qué partes se han generado con IA y qué recursos externos se han utilizado.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-grid">
+      <div>
+        <strong>Dulce Tentación</strong>
+        <span>Proyecto musical con inteligencia artificial</span>
+      </div>
+      <div>
+        <span>Curso</span>
+        <strong>2025-2026</strong>
+      </div>
+      <div>
+        <span>Materia</span>
+        <strong>Música / TIC</strong>
+      </div>
+      <div>
+        <span>Créditos</span>
+        <strong>Trabajo de aula</strong>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
